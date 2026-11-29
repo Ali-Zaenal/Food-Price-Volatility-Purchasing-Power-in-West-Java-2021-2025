@@ -1,0 +1,2 @@
+# Food-Price-Volatility-Purchasing-Power-in-West-Java-2021-2025-
+In this project, I explore how the prices of six essential commodities changed across selected cities and regencies in West Java, Indonesia, between 2021 and 2025. I also combine the commodity price data with regional minimum wage (UMK) data to get a better picture of how affordable these commodities are relative to people's earnings.
