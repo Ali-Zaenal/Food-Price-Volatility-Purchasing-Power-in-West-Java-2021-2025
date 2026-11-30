@@ -4,8 +4,8 @@ select
   min_wage_idr,
   cm.commodity_name,
   c.price, 
-  round(safe_divide(w.min_wage, c.price)* 100,2) as PPR,
-  safe_divide(c.price, w.min_wage) as EIR
+  round(safe_divide(w.min_wage, c.price),2) as PPR,
+  round(safe_divide(c.price, w.min_wage)* 100, 2) as EIR
 from `commodity_price` c
 inner join `min_wage` w
   on w.city_regency_id=c.city_regency_id and extract(year from c.date) = w.year
