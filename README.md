@@ -137,7 +137,8 @@ This represents the theoretical quantity of a commodity that could be purchased 
 
 A higher PPR indicates that more units of a commodity could be purchased relative to the minimum wage.
 
-<img width="625" height="284" alt="image" src="https://github.com/user-attachments/assets/5b2aff77-06a7-46c2-9993-016151de7255" />
+<img width="679" height="286" alt="image" src="https://github.com/user-attachments/assets/2529532f-1e1f-464c-a596-7bb4aa2cefac" />
+
 
 
 **Expenditure-to-Income Ratio (EIR)**
