@@ -129,13 +129,16 @@ The third analysis connects commodity prices with regional minimum wages to esti
 
 Two indicators were used:
 
-**Purchasing Power Ratio (PPR)**
+**Purchasing Power Ratio (PPR)** --[View SQL query](purchasing-power.sql)
 
 PPR = Monthly Minimum Wage / Commodity Price
 
 This represents the theoretical quantity of a commodity that could be purchased using an entire month's minimum wage.
 
 A higher PPR indicates that more units of a commodity could be purchased relative to the minimum wage.
+
+<img width="625" height="284" alt="image" src="https://github.com/user-attachments/assets/5b2aff77-06a7-46c2-9993-016151de7255" />
+
 
 **Expenditure-to-Income Ratio (EIR)**
 
