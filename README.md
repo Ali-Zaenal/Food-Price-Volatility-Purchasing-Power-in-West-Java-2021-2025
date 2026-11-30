@@ -228,7 +228,7 @@ Average annual wage growth:
 
 2023 recorded the highest average annual wage growth, while 2024 had a slower increase.
 
-Tasikmalaya City recorded the highest average annual wage growth across the four year-over-year comparisons, while Cirebon Regency recorded the lowest.
+Tasikmalaya City recorded the highest average annual wage growth across the four year-over-year comparisons, while Cirebon Regency recorded the lowest. -- [View SQL query](city-avg-wage-growth-4-YoY.sql)
 
 <img width="248" height="209" alt="image" src="https://github.com/user-attachments/assets/d3f5cafb-82e9-4b77-9bd6-ad11ed03dd08" />
 
