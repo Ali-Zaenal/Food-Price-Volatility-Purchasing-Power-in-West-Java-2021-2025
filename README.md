@@ -222,7 +222,7 @@ Together, these findings suggest that large red chili became more expensive rela
 
 All nine cities and regencies experienced minimum wage increases during the observation period.
 
-Average annual wage growth:
+Average annual wage growth: -- [View SQL query](avg-annual-wage-growth.sql)
 
 <img width="192" height="110" alt="image" src="https://github.com/user-attachments/assets/b9c3a4f9-c950-4a7f-95a8-2dfc9cceb066" />
 
