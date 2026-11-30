@@ -4,7 +4,6 @@ select
   min_wage_idr,
   cm.commodity_name,
   c.price, 
-  w.currency,
   round(safe_divide(w.min_wage, c.price)* 100,2) as PPR,
   safe_divide(c.price, w.min_wage) as EIR
 from `commodity_price` c
