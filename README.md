@@ -170,7 +170,7 @@ This analysis helps identify which areas experienced higher or lower minimum wag
 
 ### 1. Large Red Chili Has the Highest Price Volatility
 
-Among the six commodities analyzed, Large Red Chili recorded the highest average coefficient of variation, at approximately 31.4%.
+Among the six commodities analyzed, Large Red Chili recorded the highest average coefficient of variation, at approximately 31.4%. --[View SQL query](highest-volatility.sql)
 
 For comparison:
 
