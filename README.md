@@ -208,7 +208,7 @@ These movements show that commodity prices can change significantly within a rel
 
 ### 4. Purchasing Power Declined for Several Commodities
 
-Comparing average PPR in 2021 and 2025 shows that purchasing power declined for four of the six commodities.
+Comparing average PPR in 2021 and 2025 shows that purchasing power declined for four of the six commodities. -- [View SQL query](ppr-change.sql)
 
 <img width="436" height="143" alt="image" src="https://github.com/user-attachments/assets/e9dcd8ee-091c-4892-89e0-ab1b857f58f4" />
 
