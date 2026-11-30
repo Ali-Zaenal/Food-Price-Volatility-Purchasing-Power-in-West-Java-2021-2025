@@ -124,21 +124,19 @@ The first observation in each city-commodity series has no previous month for co
 
 
 ### 3. Purchasing Power & Expenditure-to-Income Ratio
+--[View SQL query](purchasing-power.sql)
 
 The third analysis connects commodity prices with regional minimum wages to estimate how much of a commodity could theoretically be purchased using one month's minimum wage.
 
 Two indicators were used:
 
-**Purchasing Power Ratio (PPR)** --[View SQL query](purchasing-power.sql)
+**Purchasing Power Ratio (PPR)** 
 
 PPR = Monthly Minimum Wage / Commodity Price
 
 This represents the theoretical quantity of a commodity that could be purchased using an entire month's minimum wage.
 
 A higher PPR indicates that more units of a commodity could be purchased relative to the minimum wage.
-
-<img width="679" height="286" alt="image" src="https://github.com/user-attachments/assets/2529532f-1e1f-464c-a596-7bb4aa2cefac" />
-
 
 
 **Expenditure-to-Income Ratio (EIR)**
@@ -150,6 +148,8 @@ This represents the percentage of one month's minimum wage needed to purchase on
 A higher EIR means that purchasing one unit requires a larger share of monthly minimum wage.
 
 These indicators provide another perspective on affordability by comparing commodity prices with income levels.
+
+<img width="679" height="286" alt="image" src="https://github.com/user-attachments/assets/2529532f-1e1f-464c-a596-7bb4aa2cefac" />
 
 ### 4. Regional Minimum Wage Growth (YoY)
 
