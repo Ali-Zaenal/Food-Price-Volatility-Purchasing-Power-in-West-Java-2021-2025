@@ -195,7 +195,7 @@ The MoM analysis also highlights Large Red Chili as a commodity with substantial
 Examples include:
 
 - Cirebon Regency, December 2023: approximately 176% increase.
-- Cirebon City, December 2023: approximately 144% increase.
+- Cirebon City, December 2023: approximately 144% increase. --[View SQL query](significant-monthly-price-changes.sql)
   <img width="776" height="287" alt="large_chili_high_MoM" src="https://github.com/user-attachments/assets/d7cd04cd-4619-46a6-b0b2-82eb8564b1fc" />
 
 - Cirebon Regency, May 2025: approximately 57% decrease.
