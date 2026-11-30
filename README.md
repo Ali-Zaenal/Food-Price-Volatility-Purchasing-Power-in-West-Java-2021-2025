@@ -183,7 +183,7 @@ This suggests that chili prices were considerably less stable than the other com
 Large Red Chili recorded its highest average annual volatility in 2024, with an average CV of approximately 43.1%.
 <img width="442" height="126" alt="Large_chili_cv" src="https://github.com/user-attachments/assets/66c04bda-e28b-47f2-8524-b0355f2da8d8" />
 
-Cirebon Regency recorded one of the highest individual volatility results in the dataset during 2024, at approximately 51%.
+Cirebon Regency recorded one of the highest individual volatility results in the dataset during 2024, at approximately 51%. -- [View SQL query](volatile-large-red-chili.sql)
 
 <img width="595" height="280" alt="cirebon_large_chili_cv" src="https://github.com/user-attachments/assets/73b07dd4-0fd7-4815-9b7d-a0ede7b91504" />
 
