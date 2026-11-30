@@ -157,11 +157,14 @@ The fourth analysis examines annual minimum wage changes across nine cities and 
 
 I used the `LAG()` window function to retrieve the previous year's minimum wage for each city or regency.
 
-**Formula:**
+**Formula:** --[View SQL query](wage-YoY.sql)
 
 YoY Wage Growth (%) = ((Current Year Wage - Previous Year Wage) / Previous Year Wage) × 100
 
 This analysis helps identify which areas experienced higher or lower minimum wage growth during the observation period.
+
+<img width="497" height="293" alt="image" src="https://github.com/user-attachments/assets/f4edfacb-f000-41eb-888b-bb0d55c68f7a" />
+
 
 ## 💡 Key Insights
 
