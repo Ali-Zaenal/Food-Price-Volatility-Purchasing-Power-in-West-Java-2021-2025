@@ -118,6 +118,11 @@ This calculation helps identify periods of significant price increases and decre
 
 The first observation in each city-commodity series has no previous month for comparison, so its MoM result is NULL.
 
+<img width="735" height="290" alt="image" src="https://github.com/user-attachments/assets/4c4466a5-1897-47b3-a115-493b36903ae8" />
+
+<img width="733" height="282" alt="image" src="https://github.com/user-attachments/assets/806a1ca9-5a4d-402e-b1c0-62ebc8bd7629" />
+
+
 ### 3. Purchasing Power & Expenditure-to-Income Ratio
 
 The third analysis connects commodity prices with regional minimum wages to estimate how much of a commodity could theoretically be purchased using one month's minimum wage.
