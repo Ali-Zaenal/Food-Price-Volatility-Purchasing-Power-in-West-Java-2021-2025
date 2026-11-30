@@ -93,7 +93,7 @@ I calculated the following metrics:
 - Standard deviation
 - Coefficient of Variation (CV)
 
-**Formula:**
+**Formula:** -- [View SQL query](price-volatility.sql)
 
 Coefficient of Variation (%) = (Standard Deviation / Average Price) × 100
 
