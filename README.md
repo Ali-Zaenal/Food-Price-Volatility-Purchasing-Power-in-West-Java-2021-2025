@@ -110,7 +110,7 @@ The second analysis examines monthly price increases and decreases for each comm
 
 I used the `LAG()` window function in BigQuery to retrieve the previous month's price.
 
-**Formula:**
+**Formula:** -- [View SQL query](price-MoM.sql)
 
 MoM Change (%) = ((Current Month Price - Previous Month Price) / Previous Month Price) × 100
 
